@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynByte | Software Development</title>
+    <meta name="description" content="SynByte is a premier software development studio specializing in modern web and mobile applications.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">SynByte.</a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#expertise" class="nav-link">Expertise</a></li>
+                    <li><a href="#work" class="nav-link">Work</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                <button class="mobile-menu-btn" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero pb-section pt-section">
+            <div class="container">
+                <div class="hero-content fade-up">
+                    <span class="badge">A Modern Software Studio</span>
+                    <h1 class="hero-title">Shaping<br><span class="text-gradient">Digital Reality</span></h1>
+                    <p class="hero-desc">We are SynByte. We craft high-performance, scalable web presence and applications for visionary brands. Driven by design, powered by code.</p>
+                    <div class="hero-cta">
+                        <a href="#work" class="btn btn-primary btn-lg">Explore Our Work</a>
+                        <a href="#contact" class="btn btn-secondary btn-lg">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="expertise pt-section pb-section">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Our Expertise</h2>
+                    <p class="section-subtitle">We build resilient solutions that live at the intersection of stunning design and flawless engineering.</p>
+                </div>
+
+                <div class="expertise-grid">
+                    <div class="expertise-card fade-up">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h3>Frontend Architecture</h3>
+                        <p>Beautiful, responsive, and accessible user interfaces built with modern frameworks and vanilla performance optimizations.</p>
+                    </div>
+                    <div class="expertise-card fade-up delay-1">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                        </div>
+                        <h3>Backend Systems</h3>
+                        <p>Scalable APIs, secure databases, and cloud infrastructure engineered to handle enterprise-level loads.</p>
+                    </div>
+                    <div class="expertise-card fade-up delay-2">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>Research-driven design systems and prototyping ensuring an intuitive and engaging user experience from day one.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="work pt-section pb-section">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Selected Works</h2>
+                </div>
+
+                <div class="work-grid">
+                    <article class="work-item fade-up">
+                        <div class="work-img-wrapper placeholder-img img-aura"></div>
+                        <div class="work-info">
+                            <span class="work-category">E-Commerce</span>
+                            <h3 class="work-title">Aura Storefront</h3>
+                        </div>
+                    </article>
+
+                    <article class="work-item fade-up delay-1">
+                        <div class="work-img-wrapper placeholder-img img-vantage"></div>
+                        <div class="work-info">
+                            <span class="work-category">Fintech App</span>
+                            <h3 class="work-title">Vantage Dashboard</h3>
+                        </div>
+                    </article>
+
+                    <article class="work-item fade-up">
+                        <div class="work-img-wrapper placeholder-img img-freight"></div>
+                        <div class="work-info">
+                            <span class="work-category">Logistics & Freight</span>
+                            <h3 class="work-title">FreightOne</h3>
+                        </div>
+                    </article>
+
+                    <article class="work-item fade-up delay-1">
+                        <div class="work-img-wrapper placeholder-img img-sitrak"></div>
+                        <div class="work-info">
+                            <span class="work-category">Industrial Tracking</span>
+                            <h3 class="work-title">Sitrak Nine</h3>
+                        </div>
+                    </article>
+
+                    <article class="work-item fade-up">
+                        <div class="work-img-wrapper placeholder-img img-tiam"></div>
+                        <div class="work-info">
+                            <span class="work-category">SaaS Platform</span>
+                            <h3 class="work-title">Tiam Overview</h3>
+                        </div>
+                    </article>
+
+                    <article class="work-item fade-up delay-1">
+                        <div class="work-img-wrapper placeholder-img img-worker"></div>
+                        <div class="work-info">
+                            <span class="work-category">HR Management</span>
+                            <h3 class="work-title">Worker Lemon</h3>
+                        </div>
+                    </article>
+
+                    <article class="work-item fade-up">
+                        <div class="work-img-wrapper placeholder-img img-zona"></div>
+                        <div class="work-info">
+                            <span class="work-category">Maritime Zones</span>
+                            <h3 class="work-title">Zona Navy</h3>
+                        </div>
+                    </article>
+
+                    <article class="work-item fade-up delay-1">
+                        <div class="work-img-wrapper placeholder-img img-spacity"></div>
+                        <div class="work-info">
+                            <span class="work-category">Data Analytics</span>
+                            <h3 class="work-title">Spacity Fawn</h3>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="work pt-section pb-section">
+            <div class="container">
+                 <div class="section-header fade-up">
+                    <h2 class="section-title">A culture of excellence.</h2>
+                    <p class="section-subtitle">We believe the best digital products are born from seamless collaboration and an uncompromising standard for quality code.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact pt-section pb-section">
+            <div class="container">
+                <div class="contact-box fade-up">
+                    <h2 class="contact-title">Ready to build something amazing?</h2>
+                    <p>Let's turn your idea into a reality.</p>
+                    <a href="mailto:hello@synbyte.com" class="btn btn-primary btn-lg">hello@synbyte.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 SynByte Studio. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Github</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
